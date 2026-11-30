@@ -1,6 +1,6 @@
 <div id="header" align="center">
     <h1>Welcome! </h1>
-    <h3>Data Analyst</h3>
+    <h3>Product Analyst</h3>
 </div>
 
 <div id="socials" align="center">
@@ -13,7 +13,6 @@
 </div>
 
 ### Facts about me
-- 📚 I’m currently continue improving hard skills in **Data Analysys**
 - 👩🏻‍💻 Product Analyst
 - 🗨️ Languages: Russian, English
 
